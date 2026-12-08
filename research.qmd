@@ -68,7 +68,7 @@ Using R and RStudio, I combined sentiment analysis, topic modeling, and image an
 
 The findings revealed a modest positive relationship between article sentiment and photograph brightness, highlighting how text and images can work together in news reporting.
 
-[**View Final Project Poster**](final_project_poster.html)
+[**View Research Poster**](final_project_poster.html)
 
 ## Data & Methods
 
