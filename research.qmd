@@ -60,6 +60,15 @@ I presented the analysis in an academic research poster that brings together the
 
 [**View Research Poster**](research_poster.html)
 
+### Article Sentiment and Photograph Brightness
+
+As part of my Computational Social Science coursework, I examined the relationship between written language and visual presentation in 50 news articles published by *The National*.
+
+Using R and RStudio, I combined sentiment analysis, topic modeling, and image analysis to investigate whether articles with more positive language tend to feature brighter photographs. I also explored how this relationship differs across political, economic, and cultural topics.
+
+The findings revealed a modest positive relationship between article sentiment and photograph brightness, highlighting how text and images can work together in news reporting.
+
+[**View Final Project Poster**](final_project_poster.html)
 
 ## Data & Methods
 
