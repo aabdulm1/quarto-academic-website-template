@@ -38,18 +38,6 @@ This project strengthened my interest in international political economy and in 
 
 ## Other Areas I've Explored
 
-### Economic Diversification and Rentier States
-
-Through my coursework, I have explored the challenges resource-dependent states face when attempting to diversify their economies. I am particularly interested in the Gulf and in how institutional reform, human capital, economic policy, and geopolitical change influence diversification efforts.
-
-### Political Economy of Migration
-
-I have examined the relationship between economic conditions and legal migration using Greece as a case study. This work considered how labor demand, unemployment, economic growth, and labor shortages can influence migration patterns and government policy.
-
-### Global Economic Reform
-
-Through research on Zimbabwe, I explored structural adjustment, economic instability, development, inequality, governance, and the political challenges associated with major economic reforms.
-
 ### Political Themes and Sentiment in United Nations Speeches
 
 As part of my Computational Social Science coursework, I examined United Nations General Debate speeches from 2004 to 2015 to explore recurring themes and patterns in political language.
