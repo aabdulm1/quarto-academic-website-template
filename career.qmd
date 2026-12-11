@@ -40,10 +40,18 @@ In the future, I hope to use research and empirical analysis to better understan
 [2025–2026]{.project-label}
 
 - **Post-Conflict Economies: Turkey and Syria:** researched the role of developed and emerging economies in supporting weaker and post-conflict states, using Turkey and Syria as a case study.
-- **Structural Adjustment Program for Zimbabwe:** contributed to a research project examining Zimbabwe's political economy, economic challenges, and structural adjustment.
+
+- **Structural Adjustment Program for Zimbabwe (Joint Report):** contributed to a comprehensive economic policy report examining Zimbabwe's structural challenges and proposed reforms. Authored sections on monetary policy, exchange-rate stabilization, and foreign direct investment.
+
+  [**View Full Report**](zimbabwe-sap-report.pdf)
+
 - **Political Economy of Legal Immigration in Greece:** examined how economic conditions, unemployment, labor demand, and economic growth relate to patterns of legal migration in Greece.
 - **Trust in Media:** examined declining public trust in the news media and the political and partisan divisions surrounding media trust in the United States.
-- **2025 Czech Parliamentary Election:** developed an election analysis brief examining the Czech parliamentary election and its political context.
+
+- **2025 Czech Parliamentary Election:** developed an election analysis brief examining Czechia's political parties, electoral system, voting patterns, election results, regional divisions, and political polarization.
+
+  [**View Presentation**](czech-election-analysis-2025.pdf)
+
 - **Rentier States and Economic Transformation:** examined whether rentier states can evolve toward production-based economies, focusing on institutional effectiveness, governance, and the challenges of economic transformation.
 
 - **Brazil's Trade Policy:** examined how domestic political interests, agricultural exports, industrial protection, and international economic pressures shape Brazil's trade strategy and its role in the World Trade Organization.
@@ -51,6 +59,8 @@ In the future, I hope to use research and empirical analysis to better understan
 - **Democratic Resilience in Czechia and Greece:** compared how political institutions, party systems, and economic crises influenced democratic resilience in both European countries.
 
 - **Yemen's Civil War and Peacebuilding:** examined the causes of Yemen's civil war, the roles of domestic and regional actors, and the failures of previous peace negotiations. Proposed a peacebuilding framework involving power-sharing, ceasefire enforcement, and regional non-interference.
+
+  [**View Presentation**](yemen-peacebuilding-presentation.pdf)
 
 - **Lebanon's Economic Crisis (Joint Project):** worked with a group to examine Lebanon's economic challenges, including GDP decline, inflation, unemployment, currency depreciation, and population changes.
 
